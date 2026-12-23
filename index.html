@@ -1,286 +1,120 @@
 <!doctype html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
-  <!-- Required Meta Tags -->
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <!-- Document Title, Description, and Author -->
-  <title>Amore Mio</title>
-  <meta name="description" content="">
-  <meta name="author" content="">
-
-  <!-- Favicon and Touch Icons -->
-  <link rel="icon" type="image/png" sizes="512x512" href="./assets/favicon/favicon-512x512.png">
-
-  <!-- Google Fonts Files -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Satisfy&display=swap" rel="stylesheet">
-
-  <!-- CSS Files -->
-  <link rel="stylesheet" href="./assets/css/wave-bsb.css">
-
-  <!-- BSB Head -->
-  <script type="text/javascript" src="./assets/controller/timeController.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amore Mio</title>
+<meta name="description" content="Nosso universo particular.">
+<meta name="robots" content="noindex, noimageindex">
+<meta name="theme-color" content="#15122e">
+<link rel="icon" type="image/png" href="./assets/favicon/favicon-512x512.png">
+<link rel="preload" as="image" href="./assets/img/nos/i00a.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./estilo.css">
 </head>
+<body>
+<canvas id="ceu" aria-hidden="true"></canvas>
 
-<body data-bs-spy="scroll" data-bs-target="#bsb-tpl-navbar" data-bs-smooth-scroll="true" tabindex="0">
-  <!-- Header -->
-  <header id="header" class="sticky-top bsb-tpl-header-sticky bsb-tpl-header-sticky-animationX">
+<header class="capa">
+  <img src="./assets/img/nos/i00a.webp" width="1080" height="1440" alt="Nós dois rindo um para o outro sob um teto de luzes de Natal">
+  <div class="capa-texto">
+    <h1>Amore Mio</h1>
+    <p>Para Sianca, a minha Evangeline: a estrela que eu procuro primeiro em qualquer céu.</p>
+    <a class="botao" href="#tempo">Entrar no nosso céu</a>
+  </div>
+</header>
 
-    <!-- Navbar 1 - Bootstrap Brain Component -->
-    <nav id="scrollspyNav" class="navbar navbar-expand-lg bsb-tpl-bg-blue bsb-navbar bsb-navbar-hover bsb-navbar-caret bsb-tpl-navbar-sticky" data-bsb-sticky-target="#header">
-      <div class="container">
-        <a class="navbar-brand" href="index.html">
-          <img src="./assets/img/branding/wave-logo.svg" class="bsb-tpl-logo" alt="">
-        </a>
-        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
-            <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z" />
-          </svg>
-        </button>
-        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-          <div class="offcanvas-header">
-            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-          </div>
-          <div class="offcanvas-body">
-            <ul id="bsb-tpl-navbar" class="navbar-nav justify-content-end flex-grow-1">
-              <li class="nav-item">
-                <a class="nav-link active" href="#scrollspyNav" aria-current="page" data-bs-dismiss="offcanvas" data-bs-target="#offcanvasNavbar">Início</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#scrollspyPortfolio" data-bs-dismiss="offcanvas" data-bs-target="#offcanvasNavbar">Nossos Momentos</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#scrollspyAbout" data-bs-dismiss="offcanvas" data-bs-target="#offcanvasNavbar">Razões</a>
-              </li>
-            </ul>
-          </div>
-        </div>
+<main>
+  <section class="faixa centro" id="tempo">
+    <h2 class="sobe">Juntos há</h2>
+    <div class="conta sobe" id="conta"></div>
+    <p class="relogio sobe" id="relogio"></p>
+    <p class="sobe suave" id="noites"></p>
+  </section>
+
+  <section class="faixa centro" id="constelacao">
+    <h2 class="sobe">A nossa constelação</h2>
+    <p class="sobe intro">Cada estrela é um dia nosso. Toque em uma para voltar até lá.</p>
+    <svg id="mapa" viewBox="0 0 400 372" role="group" aria-label="Constelação em forma de coração com os nossos momentos"></svg>
+    <p id="rotulo" aria-live="polite">Mi Corazón, 27 de maio de 2023</p>
+  </section>
+
+  <section id="historia">
+    <nav id="anos" aria-label="Ir para o ano"></nav>
+    <div id="lista"></div>
+  </section>
+
+  <section class="beijos" id="beijos">
+    <div class="faixa-topo centro"><h2 class="sobe">Coleção de beijos</h2><p class="sobe intro">Nenhum repetido. Arraste para o lado.</p></div>
+    <div class="trilho" id="trilho" tabindex="0" role="group" aria-label="Fotos de beijos, role para o lado"></div>
+  </section>
+
+  <section class="faixa" id="palavras">
+    <h2 class="sobe centro">Coisas que a gente já se disse</h2>
+    <div class="conversa">
+      <figure class="ele sobe"><blockquote>Te amo, meu amor! Obrigado por esse ano incrível ao seu lado.</blockquote><figcaption>Igor, junho de 2024</figcaption></figure>
+      <figure class="ela sobe"><blockquote>A vida é muito melhor com você, meu amor!</blockquote><figcaption>Sianca, junho de 2024</figcaption></figure>
+      <figure class="ela sobe"><blockquote>Sua companhia tornou a viagem tão mágica que as recordações dela me parecem um sonho!</blockquote><figcaption>Sianca, janeiro de 2025</figcaption></figure>
+      <figure class="ela sobe"><blockquote>Que nosso amor floresça sob a luz etérea da Evangeline.</blockquote><figcaption>Sianca, outubro de 2025</figcaption></figure>
+      <figure class="ele sobe"><blockquote>Foi muito bom viver mais esse ano ao seu lado. Estou ansioso para os próximos que virão.</blockquote><figcaption>Igor, virada de 2026</figcaption></figure>
+      <figure class="ela sobe"><blockquote>E você é meu personagem favorito em todas as mais belas lembranças que carrego.</blockquote><figcaption>Sianca, abril de 2026</figcaption></figure>
+      <figure class="ele sobe"><blockquote>Feliz três anos, ma belle Evangeline!</blockquote><figcaption>Igor, junho de 2026</figcaption></figure>
+      <figure class="ela sobe"><blockquote>Os três anos mais felizes que eu já vivi! Te amo além da vida!</blockquote><figcaption>Sianca, junho de 2026</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="faixa razoes" id="razoes">
+    <div class="razoes-dentro">
+      <div class="razoes-topo sobe">
+        <img src="./assets/img/about/about-img-1.png" alt="Stitch desenhando corações coloridos" width="497" height="511" loading="lazy">
+        <h2>Algumas das razões pelas quais eu te amo</h2>
+        <p>Você torna cada dia melhor. Tua importância é indescritível, agradeço por ter você na minha vida.</p>
       </div>
-    </nav>
-
-  </header>
-
-  <!-- Hero 2 - Bootstrap Brain Component -->
-  <section id="scrollspyHero" class="bsb-hero-2 bsb-tpl-bg-blue py-5 py-xl-8 py-xxl-10">
-    <div class="container overflow-hidden">
-      <div class="row gy-3 gy-lg-0 align-items-lg-center justify-content-lg-between">
-        <div class="col-12 col-lg-6 order-1 order-lg-0">
-          <h1 class="display-3 fw-bolder mb-3">Uma <mark class="bsb-tpl-highlight bsb-tpl-highlight-blue"><span class="bsb-tpl-font-hw display-2 text-accent fw-normal">Jornada</span></mark> de Felicidade Juntos</h1>
-          <p class="fs-4 mb-5">Nosso universo particular: Onde cada instante se torna uma memória inesquecível.</p>
-        </div>
-        <div class="col-12 col-lg-5 text-center">
-          <img class="img-fluid" loading="lazy" src="./assets/img/hero/hero-home.jpg" alt="" style="-webkit-mask-image: url(./assets/img/hero/hero-blob-1.svg); mask-image: url(./assets/img/hero/hero-blob-1.svg);">
-        </div>
+      <div class="lista-razoes sobe">
+        <details name="r" open><summary>Seu jeito bobinho</summary><p>Você tem um jeito bobinho e irresistivelmente bonito. Seus gestos adoráveis, sorrisos travessos e brincadeiras encantam meu coração, adicionando um toque de doçura e leveza ao nosso relacionamento.</p></details>
+        <details name="r"><summary>Seu carinho por mim</summary><p>Você é incrivelmente carinhosa, sempre demonstrando afeto de maneiras únicas e espontâneas. Seja com um sorriso, uma palavra gentil ou um gesto simples, você torna a minha vida melhor.</p></details>
+        <details name="r"><summary>A maneira como você alegra meus dias</summary><p>Você transforma até os dias mais cinzentos em comédia. Seu jeitinho cria memórias repletas de sorrisos contagiantes. Uma risada sua e tudo fica mais leve.</p></details>
+        <details name="r"><summary>Sua coragem</summary><p>A mesma que te fez subir no Skyfall comigo é a que eu vejo quando você encara a Medicina. Você vai com medo mesmo, e vai sorrindo.</p></details>
+        <details name="r"><summary>O jeito como você comemora comigo</summary><p>Cada conquista minha fica maior quando eu te vejo na plateia. O seu abraço no dia da beca vale mais do que o diploma.</p></details>
+        <details name="r"><summary>A gente nos dias comuns</summary><p>Não precisa de viagem nem de festa. Um ponto de ônibus com você já é um dos meus lugares favoritos.</p></details>
       </div>
     </div>
   </section>
 
-  <!-- Main -->
-  <main id="main">
-    <!-- Section - Portfolio -->
-    <!-- Project 2 - Bootstrap Brain Component -->
-    <section id="scrollspyPortfolio" class="py-5 py-xl-8 bsb-section-py-xxl-1">
-      <div class="container mb-5 mb-md-6 mb-xl-10">
-        <div class="row justify-content-md-center">
-          <div class="col-12 col-md-10 col-lg-9 col-xl-8 col-xxl-7 text-center">
-            <h2 class="display-3 fw-bolder mb-4">Nossos momentos em<br><mark class="bsb-tpl-highlight bsb-tpl-highlight-yellow"><span class="bsb-tpl-font-hw display-1 text-accent fw-normal" id="nossoTempo"></span></mark> juntos <span class="text-primary" style="color: red !important;">&#9829;</span></h2>
-          </div>
-        </div>
+  <section class="faixa centro" id="carta">
+    <h2 class="sobe">Uma carta para você</h2>
+    <details class="carta sobe">
+      <summary><span class="envelope" aria-hidden="true"><i></i><b>♥</b></span><span class="abrir">Abrir a carta</span></summary>
+      <div class="papel">
+        <p>Sianca, meu amor,</p>
+        <p>Quando eu fiz este site, a nossa história cabia em oito fotos. Hoje eu tive que escolher, e foi difícil deixar alguma de fora.</p>
+        <p>De lá para cá teve roda-gigante e Skyfall, mar em Porto Seguro, luzes de Natal, vestido verde, beca, congresso e bandeirinha de São João. Teve também um monte de dia comum, desses que não viram foto, e que são os que mais me fazem querer uma vida inteira com você.</p>
+        <p>Você me chama de príncipe, mas quem ilumina o caminho é você. Se um dia a noite ficar escura demais, eu já sei para onde olhar.</p>
+        <p>Este céu ainda tem muito espaço. Vamos encher de estrela?</p>
+        <p class="assina">Com todo o meu amor, Igor</p>
       </div>
+    </details>
+  </section>
 
-      <div class="container overflow-hidden">
-        <div class="row gy-2 g-md-2 g-xl-3 bsb-project-2-grid">
-          <div class="col-12 col-md-4 bsb-project-2-item">
-            <figure class="rounded rounded-3 overflow-hidden bsb-overlay-hover m-0">
-              <a href="#!">
-                <img class="img-fluid bsb-scale-up bsb-hover-scale" src="./assets/img/portfolio/project-landscape-1.jpg" alt="">
-              </a>
-              <figcaption>
-                <h3 class="text-white bsb-hover-fadeInLeft">Dia do Pedido</h3>
-                <div class="text-white bsb-hover-fadeInRight">12/06/2023</div>
-              </figcaption>
-            </figure>
-          </div>
+  <section class="final centro">
+    <button id="evangeline" aria-label="Fazer um pedido para a estrela Evangeline">
+      <svg viewBox="-50 -50 100 100" aria-hidden="true"><path d="M0-46C4-12 12-4 46 0 12 4 4 12 0 46-4 12-12 4-46 0-12-4-4-12 0-46Z"/></svg>
+    </button>
+    <p id="pedido" aria-live="polite">Toque na estrela e faça um pedido.</p>
+  </section>
+</main>
 
-          <div class="col-12 col-md-4 bsb-project-2-item">
-            <figure class="rounded rounded-3 overflow-hidden bsb-overlay-hover m-0">
-              <a href="#!">
-                <img class="img-fluid bsb-scale bsb-hover-scale-up" src="./assets/img/portfolio/project-portrait-1.jpg" alt="">
-              </a>
-              <figcaption>
-                <h3 class="text-white bsb-hover-fadeInUp">Mi Corazón</h3>
-                <div class="text-white bsb-hover-fadeInDown">27/05/2023</div>
-              </figcaption>
-            </figure>
-          </div>
+<footer>Feito para Sianca com <span aria-label="amor">♥</span></footer>
 
-          <div class="col-12 col-md-4 bsb-project-2-item">
-            <figure class="rounded rounded-3 overflow-hidden bsb-overlay-hover m-0">
-              <a href="#!">
-                <img class="img-fluid bsb-scale-up bsb-hover-scale" src="./assets/img/portfolio/project-landscape-2.jpg" alt="">
-              </a>
-              <figcaption>
-                <h3 class="text-white bsb-hover-fadeInLeft">Um Brinde a Nós!</h3>
-                <div class="text-white bsb-hover-fadeInRight">12/06/2023</div>
-              </figcaption>
-            </figure>
-          </div>
+<dialog id="tela" aria-label="Foto ampliada">
+  <figure><img id="grande" alt=""><figcaption id="legenda"></figcaption></figure>
+  <button id="antes" aria-label="Foto anterior">‹</button><button id="depois" aria-label="Próxima foto">›</button>
+  <button id="fechar">Fechar</button>
+</dialog>
 
-          <div class="col-12 col-md-4 bsb-project-2-item">
-            <figure class="rounded rounded-3 overflow-hidden bsb-overlay-hover m-0">
-              <a href="#!">
-                <img class="img-fluid bsb-scale bsb-hover-scale-up" src="./assets/img/portfolio/project-portrait-2.jpg" alt="">
-              </a>
-              <figcaption>
-                <h3 class="text-white bsb-hover-fadeInUp">Pork's</h3>
-                <div class="text-white bsb-hover-fadeInDown">19/08/2023</div>
-              </figcaption>
-            </figure>
-          </div>
-
-          <div class="col-12 col-md-4 bsb-project-2-item">
-            <figure class="rounded rounded-3 overflow-hidden bsb-overlay-hover m-0">
-              <a href="#!">
-                <img class="img-fluid bsb-scale bsb-hover-scale-up" src="./assets/img/portfolio/project-portrait-3.jpg" alt="">
-              </a>
-              <figcaption>
-                <h3 class="text-white bsb-hover-fadeInUp">Casa do Fabiano</h3>
-                <div class="text-white bsb-hover-fadeInDown">30/09/2023</div>
-              </figcaption>
-            </figure>
-          </div>
-
-          <div class="col-12 col-md-4 bsb-project-2-item">
-            <figure class="rounded rounded-3 overflow-hidden bsb-overlay-hover m-0">
-              <a href="#!">
-                <img class="img-fluid bsb-scale bsb-hover-scale-up" src="./assets/img/portfolio/project-portrait-4.jpg" alt="">
-              </a>
-              <figcaption>
-                <h3 class="text-white bsb-hover-fadeInUp">Juntos Daqui Em Diante</h3>
-                <div class="text-white bsb-hover-fadeInDown">12/06/2023</div>
-              </figcaption>
-            </figure>
-          </div>
-
-          <div class="col-12 col-md-4 bsb-project-2-item">
-            <figure class="rounded rounded-3 overflow-hidden bsb-overlay-hover m-0">
-              <a href="#!">
-                <img class="img-fluid bsb-scale-up bsb-hover-scale" src="./assets/img/portfolio/project-landscape-3.jpg" alt="">
-              </a>
-              <figcaption>
-                <h3 class="text-white bsb-hover-fadeInLeft">Meu Bhar</h3>
-                <div class="text-white bsb-hover-fadeInRight">21/10/2023</div>
-              </figcaption>
-            </figure>
-          </div>
-
-          <div class="col-12 col-md-4 bsb-project-2-item">
-            <figure class="rounded rounded-3 overflow-hidden bsb-overlay-hover m-0">
-              <a href="#!">
-                <img class="img-fluid bsb-scale-up bsb-hover-scale" src="./assets/img/portfolio/project-landscape-4.jpg" alt="">
-              </a>
-              <figcaption>
-                <h3 class="text-white bsb-hover-fadeInLeft">Seus 18 Anos!</h3>
-                <div class="text-white bsb-hover-fadeInRight">27/06/2023</div>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section - About -->
-    <section id="scrollspyAbout" class="bsb-tpl-bg-alice-blue py-5 py-xl-8 bsb-section-py-xxl-1">
-      <!-- FAQ 1 - Bootstrap Brain Component -->
-      <div class="container">
-        <div class="row gy-5 gy-lg-0 align-items-lg-center">
-          <div class="col-12 col-lg-6">
-            <img class="img-fluid rounded" loading="lazy" src="./assets/img/about/about-img-1.png" alt="">
-          </div>
-          <div class="col-12 col-lg-6">
-            <div class="row justify-content-xl-end">
-              <div class="col-12 col-xl-11">
-                <h2 class="display-3 fw-bolder mb-4">Algumas das <mark class="bsb-tpl-highlight bsb-tpl-highlight-blue"><span class="bsb-tpl-font-hw display-1 text-accent fw-normal">razões</span></mark><br>pelas quais eu te amo.</h2>
-                <p class="fs-4 mb-5"> Você torna cada dia melhor. Tua importância é indescritível, agradeço por ter você na minha vida.</p>
-                <div class="accordion accordion-flush" id="accordionExample">
-                  <div class="accordion-item">
-                    <h2 class="accordion-header" id="headingOne">
-                      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                        Seu Jeito Bobinho <span>&#128541;</span>
-                      </button>
-                    </h2>
-                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
-                      <div class="accordion-body">
-                        Você tem um jeito bobinho e irresistivelmente bonito. Seus gestos adoráveis, sorrisos travessos e brincadeiras encantam meu coração, adicionando um toque de doçura e leveza ao nosso relacionamento.
-                      </div>
-                    </div>
-                  </div>
-                  <div class="accordion-item">
-                    <h2 class="accordion-header" id="headingTwo">
-                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                        Seu carinho por mim <span>&#128525;</span>
-                      </button>
-                    </h2>
-                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
-                      <div class="accordion-body">
-                        Você é incrivelmente carinhosa, sempre demonstrando afeto de maneiras únicas e espontâneas. Seja com um sorriso, uma palavra gentil ou um gesto simples, você torna a minha vida melhor.
-                      </div>
-                    </div>
-                  </div>
-                  <div class="accordion-item">
-                    <h2 class="accordion-header" id="headingThree">
-                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                        A maneira como você alegra meus dias <span>&#128522;</span>
-                      </button>
-                    </h2>
-                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
-                      <div class="accordion-body">
-                        Você transformando até os dias mais cinzentos em comédia. Seu jeitinho cria memórias repletas de sorrisos contagiantes. Uma risada sua e tudo fica mais leve.
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-     
-    </section>
-  
-  <footer style="background-color: #FFE6E5; padding-bottom: 1%;">
-    <hr style="margin-top: 0!important;"/>
-    <section>
-      <div class="container">
-        <div class="copyright text-center text-md-start">
-          <center>&copy;2023. All Rights Reserved.</center>
-        </div>
-        <div class="credits text-secondary text-center text-md-start mt-2 fs-7">
-          <center>Built for Sianca with <span class="text-primary" style="color: red !important;">&#9829;</span></center>
-        </div>
-      </div>
-    </section>
-  </footer>
-
-  <!-- Javascript Files: Vendors -->
-  <script src="https://unpkg.com/jquery@3.6.1/dist/jquery.min.js"></script>
-  <script src="https://unpkg.com/isotope-layout@3.0.6/dist/isotope.pkgd.min.js"></script>
-  <script src="https://unpkg.com/isotope-packery@2.0.1/packery-mode.pkgd.min.js"></script>
-  <script src="https://unpkg.com/imagesloaded@5.0.0/imagesloaded.pkgd.min.js"></script>
-  <script src="https://unpkg.com/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Javascript Files: Controllers -->
-  <script src="./assets/controller/project-2.js"></script>
-  <script src="./assets/controller/wave-bsb.js"></script>
-
-  <!-- BSB Body End -->
-  <!-- publicacao-teste-2026-12-23 -->
+<script src="./momentos.js"></script>
+<script src="./site.js"></script>
 </body>
-
 </html>
